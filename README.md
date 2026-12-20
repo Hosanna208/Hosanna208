@@ -1,7 +1,7 @@
 ## Hi, I'm Hosanna 👋
 
 ## About Me
-I am an enthusiastic learner currently diving deep into front-end development through the ALX Software Engineering Program. I'm inspired by creativity, design, and building great user experiences. I’m on a mission to become a professional front-end developer, and I thrive on doing hard things, solving complex problems, and constantly improving my skills.
+I am a certified Virtual Assistant and a Customer Service Representative with 3+ years of experience. Also, I am an enthusiastic learner currently diving deep into front-end development through the ALX Software Engineering Program. I'm inspired by creativity, design, and building great user experiences. I’m on a mission to become a professional front-end developer, and I thrive on doing hard things, solving complex problems, and constantly improving my skills.
 
 ## 💡 What inspires me?
 - Doing hard things 💪
